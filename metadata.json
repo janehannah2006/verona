@@ -1,0 +1,8 @@
+{
+  "name": "Veloura",
+  "description": "Discover Your Everyday Style — Premium modern fashion and lifestyle e-commerce storefront.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
